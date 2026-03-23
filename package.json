@@ -3,7 +3,7 @@
   "displayName": "SVG to React Converter",
   "description": "VS Code extension that automatically converts raw SVG code into React-compatible JSX during paste or via manual command.",
   "publisher": "thesukhjitbajwa",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "license": "MIT",
   "engines": {
     "vscode": "^1.110.0"
@@ -28,6 +28,10 @@
   ],
   "main": "./dist/extension.js",
   "icon": "resource/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/the-sukhsingh/svg-react-converter.git"
+  },
   "contributes": {
     "commands": [
       {
